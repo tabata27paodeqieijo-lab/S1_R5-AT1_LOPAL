@@ -1,23 +1,17 @@
-let opcao
+let soma = 0;
+let quantidade = 0;
+let entrada;
+
 do {
-    opcao = Number(prompt("selecione umas das opçoes: 1 - coloque o produto \ 2 - lista de produtos \ 3 - sair"));
+     entrada =  Number(prompt('digite um valor'));
+   
+    if(!isNaN (entrada) && entrada !== 0) {
+        soma += entrada;
+        quantidade += 1;
+ 
+        }
+    } while (entrada !== 0);
+
+    let media = soma / quantidade;
     
- switch (opcao) {
-    
- case 1:
-    // usuário voltou ao menu inicial
-    break;
-
-case 2:
-    // usuário continua navegando no menu
-    break;
-
-case 3:
-    alert("sistema encerrado");
-    break;
-default:
-    alert("opcao invalida");
-
-  }
-
-} while (opcao !== 3);
+alert(`quantidade de números digitados: ${quantidade};soma dos números: ${soma}; média dos números: ${media}`);
